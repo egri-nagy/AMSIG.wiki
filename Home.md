@@ -1,3 +1,3 @@
 # AMSIG meetings
 
-* 2016 May 11, **Finite Diagram Semigroups**, Attila Egri-Nagy
+* 2016 May 11, **Finite Diagram Semigroups**, Attila Egri-Nagy, Abstract: The talk will introduce semigroups as abstract algebraic structures and their natural representation as sets of transformations closed under function composition. Transformation semigroups have a nice visual representation, where multiplication corresponds to stacking diagrams. This diagrammatic approach can be extended for a larger class of semigroups. The talk will go through the applications of diagram semigroups and the current open questions, with special emphasis on their recent computational enumeration. The talk contains elementary definitions and intuitive operations only, therefore it is suitable for a wider audience. 
