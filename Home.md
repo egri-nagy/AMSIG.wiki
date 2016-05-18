@@ -1,5 +1,13 @@
 # AMSIG meetings
 
+* 2016 Jun 8, Andrew Croft, Akita International University,
+
+* 2016 Jun 1,
+
+* 2016 May 25, **Chasing repetitions** by Szilárd Zsolt Fazekas, Akita University,
+ 
+ Abstract: The topic is repetitions in the context of combinatorics on words. First, I will introduce basic concepts and tools used in the combinatorial study of sequences over finite alphabets. I will address the two main question sets regarding repetitions: avoidability and upper/lower bounds. After the introductory part, I will present some results about bounding repetitions and the ideas along which I am trying to create a framework for unified upper bounds on different types of repetitions.
+
 * 2016 May 18, **Orders on orders** by Florent Domenach, Akita International University, 
 
  Abstract: In this talk, I will introduce the foundations of Formal Concept Analysis (FCA) based on the notion of order. I will start with basic concepts related with orders as binary relations to lattices, before introducing their uses in data mining. I will finish the talk with some brief presentation of two of my research themes, the first one on FCA on orders, in phylogenetic, and the second one on orders on FCA,  with pattern structures for semantic analysis. 
