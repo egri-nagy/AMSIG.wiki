@@ -4,7 +4,7 @@ Current meeting place and time: Wednesday 5:00PM at Yugasusha, Room 3
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
-* 2016 Jun 8, Andrew Croft, Akita International University,
+* 2016 Jun 8, Andrew Crofts, Akita International University,
 
 * 2016 Jun 1, TBA
 
