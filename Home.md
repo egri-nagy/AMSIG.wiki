@@ -6,7 +6,7 @@ Current meeting place and time: Wednesday 5:00PM at Yugasusha, Room 3
 
 * 2016 Jun 8, Andrew Crofts, Akita International University,
 
-* 2016 Jun 1, TBA
+* 2016 Jun 1, Marcin Schroeder, Akita International University
 
 * 2016 May 25, **Chasing repetitions** by Szilárd Zsolt Fazekas, Akita University,
  
