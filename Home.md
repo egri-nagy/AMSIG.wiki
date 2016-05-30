@@ -6,7 +6,9 @@ Current meeting place and time: Wednesday 5:00PM at Yugasusha, Room 3
 
 * 2016 Jun 8, Andrew Crofts, Akita International University,
 
-* 2016 Jun 1, Marcin Schroeder, Akita International University
+* 2016 Jun 1, **Delights and Pitfalls of Generalization: Closure Space Formulation of Mathematical Theories** by Marcin J. Schroeder, Akita International University
+
+ Abstract: The main objective of this presentation is to show that closure space theory can be used as a uniform conceptual framework for a wide range of mathematical theories. The emphasis will be on logic, algebraic systems, topology, geometry, convexity theory, formalism for quantum mechanics, but the list of mathematical theories conceptualized with closure spaces is much longer. Closure space formulation of theories was frequently utilized for the purpose of generalization. Some dangers of generalization will be discussed. 
 
 * 2016 May 25, **Chasing repetitions** by Szilárd Zsolt Fazekas, Akita University,
  
