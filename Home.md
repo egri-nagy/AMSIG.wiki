@@ -4,13 +4,12 @@ Current meeting place and time: Wednesday 5:00PM at Yugasusha, Room 3
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
+* 2016 Jun 22, 5:30PM!!! **Delights and Pitfalls of Generalization: Closure Space Formulation of Mathematical Theories** by Marcin J. Schroeder, Akita International University
+
+ Abstract: The main objective of this presentation is to show that closure space theory can be used as a uniform conceptual framework for a wide range of mathematical theories. The emphasis will be on logic, algebraic systems, topology, geometry, convexity theory, formalism for quantum mechanics, but the list of mathematical theories conceptualized with closure spaces is much longer. Closure space formulation of theories was frequently utilized for the purpose of generalization. Some dangers of generalization will be discussed. 
 * 2016 Jun 8, **Moving messages** by Andrew Crofts, Akita International University,
 
   Abstract: This presentation will introduce the process of RNA localisation; a widely-used mechanism for targeting proteins to specific locations within cells. In addition to providing an overview of progress made by studying RNA localisation in rice seeds, I will also introduce both theoretical and practical aspects of some key methods and approaches employed in my own lab, and by life scientists in laboratories throughout the world. Finally, all participants will be given the opportunity to crack the genetic code.
-
-* **CANCELLED! will be rescheduled** 2016 Jun 1, **Delights and Pitfalls of Generalization: Closure Space Formulation of Mathematical Theories** by Marcin J. Schroeder, Akita International University
-
- Abstract: The main objective of this presentation is to show that closure space theory can be used as a uniform conceptual framework for a wide range of mathematical theories. The emphasis will be on logic, algebraic systems, topology, geometry, convexity theory, formalism for quantum mechanics, but the list of mathematical theories conceptualized with closure spaces is much longer. Closure space formulation of theories was frequently utilized for the purpose of generalization. Some dangers of generalization will be discussed. 
 
 * 2016 May 25, **Chasing repetitions** by Szilárd Zsolt Fazekas, Akita University,
  
