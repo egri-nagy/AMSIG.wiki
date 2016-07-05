@@ -4,7 +4,7 @@ Meeting time: Wednesday 5:00PM, location varies.
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
-* 2016 July 6, 5:00PM, Akita University, Engineering Building No 5. 3rd floor, Room 306 
+* 2016 July 6, 5:00PM, Akita University, Engineering Building No 5. 1st floor, Room 101 
   
   **Delights and Pitfalls of Generalization: Closure Space Formulation of Mathematical Theories (continued, with recap)** by Marcin J. Schroeder, Akita International University
 
