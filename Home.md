@@ -6,7 +6,7 @@ Meeting time: Wednesday 5:00PM, location varies.
 
 * 2016 July 13, 5:00 PM, AIU, A building, Physics Lab
 
-** Symmetry project kickoff meeting ** series of short presentations and discussion.
+  **Symmetry project kickoff meeting** - series of short presentations and discussion.
 
 * 2016 July 6, 5:00PM, Akita University, Engineering Building No 5. 1st floor, Room 101 
   
