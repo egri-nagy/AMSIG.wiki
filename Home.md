@@ -4,7 +4,7 @@ Meeting time: Wednesday 5:00PM, location varies.
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
-* 2016 July 13, 5:00 PM, AIU, A building, Physics Lab
+* 2016 July 13, 5:00 PM, AIU, Classroom B203
 
   **Symmetry project kickoff meeting** - series of short presentations and discussion.
 
