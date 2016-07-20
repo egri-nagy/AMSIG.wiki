@@ -4,6 +4,9 @@ Meeting time: Wednesday 5:00PM, location varies.
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
+* 2016 July 20, 5:00 PM, Akita University, Engineering Building No 5. 1st floor, Room 101
+  Speaker: Akihiro Yamamura, Akita University
+
 * 2016 July 13, 5:00 PM, AIU, Classroom B203
 
   **Symmetry project kickoff meeting** - series of short presentations and discussion.
