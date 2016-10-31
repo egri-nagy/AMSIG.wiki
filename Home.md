@@ -4,6 +4,12 @@ Meeting time: Wednesday 5:00PM, location varies.
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
+* 2016 Nov 1, 5pm AIU room D103
+
+  Speaker: Marcin Shcroeder, AIU, Title: **Symmetries in a Closure Space**
+
+  Abstract: Concept of symmetry as invariance with respect to a group of transformations originated in the works of Klein (Erlangen Program) and Lie in the context of geometry. Later it became a paradigm for physics, chemistry and other disciplines of science. Finally, the ideas from the Erlangen Program stimulated the development of structuralism. However, all applications of the idea that could not refer to the context of geometry (i.e. could not use geometric coordinatization) failed to provide new results and the interest in structuralism as a universal tool for study of complex systems diminished. I will present a generalization of the formalism for symmetries that does not require coordinatization. The central concept for the formalism is that of a closure space. Before the new formalism is presented,  concepts involved in closure spaces necessary for the formalism will be introduced and explained. 
+
 * 2016 July 20, 5:00 PM, Akita University, Engineering Building No 5. 1st floor, Room 101
   Speaker: Akihiro Yamamura, Akita University, Title: **Research on Inverse Semigroups**
 
