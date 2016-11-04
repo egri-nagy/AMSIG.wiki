@@ -4,13 +4,13 @@ Meeting time: Wednesday 5:00PM, location varies.
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
-* 2016 Nov 8, Akita University?, ???
+* 2016 Nov 8, Akita University, 17:30-19:00
 
   Speaker: Attila Egri-Nagy, AIU
 
   Title: Computation as Function Evaluation - From the roots of LISP to the success of Clojure
 
-  Abstract: FORTRAN (FORmula TRANslation) was the first high-level programming language, designed for numerical computation. The second was LISP (LISt Processing), for symbolic computation. LISP is defined around the mathematical notions of  function evaluation and function composition. It has a very simple syntax, thus the whole language can easily be described even on the blackboard. This talk will do exactly that, then we will proceed from the historic core of LISP to a modern incarnation: Clojure. 
+  Abstract: FORTRAN (FORmula TRANslation) was the first high-level programming language, designed for numerical computation. The second was LISP (LISt Processing), for symbolic computation. Both languages are still around. LISP is defined around the mathematical notions of  function evaluation and function composition. It has a very simple syntax, thus the whole language can easily be described even on the blackboard. This talk will do exactly that, then we will proceed from the historic core of LISP to a modern incarnation: Clojure (clojure.org). This language will be taught at AIU from next Spring, see https://replforce.wordpress.com/2016/10/11/poetry-of-programming/ for more information.
 
 * TO BE RESCHEDULED
 
