@@ -4,7 +4,7 @@ Meeting time: Wednesday 5:00PM, location varies.
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
-* 2016 Nov 8, Akita University, 17:30-19:00
+* 2016 Nov 8, Akita University, 17:30-19:00 Engineering Building 7, room 209 on the second floor
 
   Speaker: Attila Egri-Nagy, AIU
 
