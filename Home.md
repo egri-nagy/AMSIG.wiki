@@ -4,7 +4,7 @@ Meeting time: Tuesday 5:30PM, location varies.
 
 [#AkitaMath](https://twitter.com/hashtag/AkitaMath)
 
-* Nov 29, Akita University (to be confirmed)
+* Nov 29, 17:30, Akita University, Engineering building 7, Room 209
 
   Speaker: Marcin Shcroeder, AIU, Title: **Symmetries in a Closure Space**
 
